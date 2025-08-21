@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Choisir le type de compte</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type='text/css' href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-xl-10">
+                <div class="main-card">
+                    <div class="header-section">
+                        <h1 class="display-6 fw-bold mb-3">Choisir le type de compte</h1>
+                        <p class="fs-5 mb-0 opacity-90">Sélectionnez le type de compte que vous souhaitez créer</p>
+                    </div>
+
+                    <!-- Cards Section -->
+                    <div class="cards-container">
+                        <div class="row g-4">
+                            <!-- Patient Card -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card hover-card patient-card shadow-sm">
+                                    <div class="card-body text-center">
+                                        <div class="card-content">
+                                            <div class="icon-circle bg-primary bg-opacity-10">
+                                                <i class="fas fa-user-injured fa-2x text-primary"></i>
+                                            </div>
+                                            
+                                            <h3 class="card-title">Patient</h3>
+                                            <p class="card-description text-muted">
+                                                Créer un compte patient pour gérer vos documents médicaux 
+                                                et accéder à vos consultations en toute sécurité.
+                                            </p>
+                                            
+                                            <a href="{% url 'register_patient' %}" class="btn btn-register btn-patient">
+                                                <i class="fas fa-user-plus"></i>
+                                                S'inscrire comme patient
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Doctor Card -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card hover-card doctor-card shadow-sm">
+                                    <div class="card-body text-center">
+                                        <div class="card-content">
+                                            <div class="icon-circle bg-success bg-opacity-10">
+                                                <i class="fas fa-user-md fa-2x text-success"></i>
+                                            </div>
+                                            
+                                            <h3 class="card-title">Médecin</h3>
+                                            <p class="card-description text-muted">
+                                                Créer un compte médecin pour accéder aux dossiers patients 
+                                                et gérer efficacement vos consultations.
+                                            </p>
+                                            
+                                            <a href="{% url 'register_doctor' %}" class="btn btn-register btn-doctor">
+                                                <i class="fas fa-stethoscope"></i>
+                                                S'inscrire comme médecin
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Admin Card -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="card hover-card admin-card shadow-sm">
+                                    <div class="card-body text-center">
+                                        <div class="card-content">
+                                            <div class="icon-circle bg-warning bg-opacity-10">
+                                                <i class="fas fa-user-shield fa-2x text-warning"></i>
+                                            </div>
+                                            
+                                            <h3 class="card-title">Administrateur</h3>
+                                            <p class="card-description text-muted">
+                                                Créer un compte administrateur pour gérer le système, 
+                                                superviser les utilisateurs et paramètres.
+                                            </p>
+                                            
+                                            <a href="{% url 'register_admin' %}" class="btn btn-register btn-admin">
+                                                <i class="fas fa-cogs"></i>
+                                                S'inscrire comme admin
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Login Link Section -->
+                        <div class="login-link-section">
+                            <p class="mb-0">
+                                <i class="fas fa-info-circle me-2 text-primary"></i>
+                                Vous avez déjà un compte?
+                                <a href="{% url 'login' %}" class="login-link">Connectez-vous ici</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
